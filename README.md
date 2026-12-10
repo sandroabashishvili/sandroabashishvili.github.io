@@ -16,13 +16,19 @@ Ich entwickle praxisorientierte Softwarelösungen, die Abläufe, Daten und Entsc
 
 Plattform zur transparenten Beobachtung regelbasierter Bitcoin-Strategien mit Signalen, Entry-/TP-/SL-Plänen, simulierten Positionen und nachvollziehbarer Entscheidungslogik.
 
-[Live](https://sandro-abashishvili.de/Bitcoin-Live-Signals/) · [Repository](https://github.com/sandroabashishvili/Bitcoin-Live-Signals)
+[Live](https://sandro-abashishvili.de/Bitcoin-Live-Signals/) · [Repository](https://github.com/sandroabashishvili/Bitcoin-Live-Signals) · [YouTube](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
+
+### Universal Video Studio
+
+Vollautomatisierte, 100 % lokale KI-Videopipeline für tägliche Kurzvideos mit Ollama, GPU-Bildgenerierung, Kokoro-TTS, Remotion-Rendering und automatischem Upload auf YouTube Shorts, Facebook und Instagram Reels.
+
+[YouTube DE](https://www.youtube.com/@HessenAktuellDE) · [Instagram DE](https://www.instagram.com/hessenaktuellde/) · [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
 
 ### Hessen Aktuell
 
 Automatisiertes regionales Informationsportal für Hessen mit strukturierten Nachrichten-, Themen-, Stadt-, Archiv- und Stellenangebotsseiten.
 
-[Live](https://sandro-abashishvili.de/hessen-aktuell/) · [Repository](https://github.com/sandroabashishvili/hessen-aktuell)
+[Live](https://sandro-abashishvili.de/hessen-aktuell/) · [Repository](https://github.com/sandroabashishvili/hessen-aktuell) · [YouTube](https://www.youtube.com/@HessenAktuellDE) · [Instagram](https://www.instagram.com/hessenaktuellde/)
 
 ### Logistics Operations Dashboard
 
@@ -65,4 +71,4 @@ Die Portfolio-Seite selbst ist als leichtgewichtige statische Website mit HTML, 
 
 ## Kontakt
 
-[Portfolio](https://sandro-abashishvili.de/) · [GitHub](https://github.com/sandroabashishvili) · [LinkedIn](https://www.linkedin.com/in/aleksandre-abashishvili-03417617a/)
+[Portfolio](https://sandro-abashishvili.de/) · [GitHub](https://github.com/sandroabashishvili) · [LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/)

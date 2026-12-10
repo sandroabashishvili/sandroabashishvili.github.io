@@ -123,8 +123,7 @@ h1, h2, h3 { text-wrap: balance; hyphens: none; }
 }
 .featured-project .project-actions a { color: var(--lime); }
 .project-card .project-actions a { color: var(--green); }
-.featured-project .project-actions a:hover,
-.project-card .project-actions a:hover { color: var(--green-2); }
+.project-card .project-actions a:hover { color: var(--project-action-hover); }
 .featured-project .project-actions a:hover { color: var(--mint); }
 
 /* Secondary project cards (balanced 2x2 grid on desktop & tablet, 1-col on mobile) */
@@ -275,7 +274,7 @@ h1, h2, h3 { text-wrap: balance; hyphens: none; }
     padding: 9px 10px;
     border: 1px solid rgb(255 255 255 / 7%);
     border-radius: 10px;
-    background: rgb(255 255 255 / 3.5%);
+    background: var(--mobile-link-bg);
     color: var(--muted);
     font-size: .82rem;
     font-weight: 780;
@@ -285,7 +284,7 @@ h1, h2, h3 { text-wrap: balance; hyphens: none; }
   .topbar nav[data-mobile-menu] a:hover,
   .topbar nav[data-mobile-menu] a:focus-visible {
     border-color: color-mix(in srgb, var(--green) 45%, transparent);
-    background: var(--surface-2);
+    background: var(--mobile-link-hover-bg);
     color: var(--ink);
   }
   .topbar nav[data-mobile-menu] .mobile-nav-cv {
@@ -478,26 +477,4 @@ h1, h2, h3 { text-wrap: balance; hyphens: none; }
   .contact { padding: 18px; }
   .contact h2 { font-size: clamp(1.48rem, 6.35vw, 1.68rem); }
   .footer-profile { gap: 4px 7px; font-size: .68rem; }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --muted: #c0cbc5;
-    --surface: #101b17;
-    --surface-2: #16231e;
-    --line: #31443b;
-  }
-  .journey article,
-  .capabilities article,
-  .project-card { border-color: var(--line); }
-  .capabilities article > span { color: #b8c5bf; }
-  .project-card .project-actions a { color: var(--green); }
-  .project-card .project-actions a:hover { color: var(--mint); }
-  .project-list { box-shadow: 0 14px 38px rgb(0 0 0 / 16%); }
-  .topbar nav[data-mobile-menu] a {
-    border-color: rgb(255 255 255 / 7%);
-    background: rgb(255 255 255 / 3%);
-  }
-  .topbar nav[data-mobile-menu] a:hover,
-  .topbar nav[data-mobile-menu] a:focus-visible { background: #17241f; }
 }

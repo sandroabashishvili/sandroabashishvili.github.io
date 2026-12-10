@@ -13,12 +13,17 @@
   <link rel="stylesheet" href="/assets/styles.css">
   <link rel="stylesheet" href="/assets/polish.css">
   <style>
+    :root { color-scheme: light dark; }
     .not-found { display: grid; min-height: 100dvh; place-items: center; padding: 32px 0; }
     .not-found-card { width: min(720px, calc(100% - 32px)); padding: clamp(32px, 6vw, 64px); border: 1px solid var(--line); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow); }
     .not-found-card h1 { margin-bottom: 18px; }
     .not-found-card p:not(.kicker) { margin: 0 0 28px; color: var(--muted); }
-    .not-found-card .button { border-color: var(--green); background: var(--green); color: #fff; text-decoration: none; }
-    @media (prefers-color-scheme: dark) { .not-found-card .button { border-color: var(--mint); background: var(--mint); color: #07100d; } }
+    .not-found-card .button {
+      border-color: light-dark(var(--green), var(--mint));
+      background: light-dark(var(--green), var(--mint));
+      color: light-dark(#fff, #07100d);
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
