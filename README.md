@@ -12,7 +12,7 @@ Ich entwickle praxisorientierte Softwarelösungen, die Abläufe, Daten und Entsc
 
 ## Ausgewählte Projekte
 
-### SmartSignalHub – Bitcoin Live Signals
+### Bitcoin Live Signals
 
 Plattform zur transparenten Beobachtung regelbasierter Bitcoin-Strategien mit Signalen, Entry-/TP-/SL-Plänen, simulierten Positionen und nachvollziehbarer Entscheidungslogik.
 
