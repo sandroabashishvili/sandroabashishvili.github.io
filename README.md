@@ -22,11 +22,11 @@ Plattform zur transparenten Beobachtung regelbasierter Bitcoin-Strategien mit Si
 
 Vollautomatisierte, 100 % lokale KI-Videopipeline für tägliche Kurzvideos mit Ollama, GPU-Bildgenerierung, Kokoro-TTS, Remotion-Rendering und automatischem Upload auf YouTube Shorts, Facebook und Instagram Reels.
 
-[YouTube DE](https://www.youtube.com/@HessenAktuellDE) · [Instagram DE](https://www.instagram.com/hessenaktuellde/) · [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
+[Repository](https://github.com/sandroabashishvili/universal-video-studio) · [YouTube DE](https://www.youtube.com/@HessenAktuellDE) · [Instagram DE](https://www.instagram.com/hessenaktuellde/) · [YouTube EN](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
 
 ### Hessen Aktuell
 
-Automatisiertes regionales Informationsportal für Hessen mit strukturierten Nachrichten-, Themen-, Stadt-, Archiv- und Stellenangebotsseiten.
+Automatisiertes Regionalportal für Nachrichten (12 offizielle Quellen, 8 Themen, 4 Städte, 10-Tage-Archiv) und Stellenangebote im öffentlichen Dienst (7 Arbeitgeberportale) mit Diagnostics-Gate, Playwright-Layout-Audit und GitHub Actions CI.
 
 [Live](https://sandro-abashishvili.de/hessen-aktuell/) · [Repository](https://github.com/sandroabashishvili/hessen-aktuell) · [YouTube](https://www.youtube.com/@HessenAktuellDE) · [Instagram](https://www.instagram.com/hessenaktuellde/)
 
@@ -42,11 +42,11 @@ Flask-/SQLite-Anwendung für Schüler, Kurse, Gruppen, Unterricht, Anwesenheit u
 
 [Demo](https://sandro-abashishvili.de/education-center-crm/) · [Repository](https://github.com/sandroabashishvili/education-center-crm)
 
-### Project Quality & Release Inspector
+### Portfolio Quality System
 
-Konfigurationsgesteuerte QA-Plattform für mehrere Websites und Python-Anwendungen mit Code-, Browser-, SEO-, Accessibility- und Security-Prüfungen sowie Release-Entscheidungen.
+Konfigurationsgesteuerte QA-Plattform für mehrere Websites und Python-Anwendungen mit Code-, Browser-, SEO-, Accessibility- und Security-Prüfungen sowie Release-Entscheidungen und GitHub Actions CI.
 
-Internes Werkzeug für die lokale Projektprüfung; derzeit kein öffentliches Repository.
+[Repository](https://github.com/sandroabashishvili/portfolio-quality-system)
 
 ### Georgien Atlas
 
@@ -71,4 +71,4 @@ Die Portfolio-Seite selbst ist als leichtgewichtige statische Website mit HTML, 
 
 ## Kontakt
 
-[Portfolio](https://sandro-abashishvili.de/) · [GitHub](https://github.com/sandroabashishvili) · [LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/)
+[Portfolio](https://sandro-abashishvili.de/) · [GitHub](https://github.com/sandroabashishvili) · [LinkedIn](https://www.linkedin.com/in/sandro-abashishvili/) · [YouTube](https://www.youtube.com/@HessenAktuellDE)
