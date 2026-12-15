@@ -485,9 +485,8 @@ h1 em { color: var(--lime); font-style: normal; }
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 .project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-.project-image { position: relative; display: block; aspect-ratio: 1200 / 690; overflow: hidden; border-bottom: 1px solid var(--line); background: #e8ede8; }
+.project-image { position: relative; display: block; aspect-ratio: 1200 / 690; overflow: hidden; border-bottom: 1px solid var(--line); background: #09110f; }
 .project-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 220ms ease; }
-.project-image img[src*="education-crm"] { object-position: top center; }
 .project-card:hover .project-image img { transform: scale(1.015); }
 .project-content { display: flex; min-width: 0; flex: 1; flex-direction: column; padding: 24px; }
 .project-content h3 { margin: 20px 0 10px; font-size: clamp(1.3rem, 2vw, 1.75rem); line-height: 1.06; letter-spacing: -.04em; }
