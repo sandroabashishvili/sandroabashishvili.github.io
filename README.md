@@ -63,11 +63,11 @@ Datenbasierter Web-Atlas mit interaktiver Karte, Regions- und Gemeindedaten sowi
 - Dashboards, CRM- und interne Werkzeuge
 - JSON- und CSV-Verarbeitung
 - Tests, Debugging und Release-Prüfung
-- Git, GitHub, Linux/WSL und GitHub Pages
+- Git, GitHub, Linux/WSL und VPS-Betrieb (Caddy, `systemd`)
 
 ## Portfolio-Technik
 
-Die Portfolio-Seite selbst ist als leichtgewichtige statische Website mit HTML, CSS und Vanilla JavaScript umgesetzt und wird über GitHub Pages veröffentlicht.
+Die Portfolio-Seite selbst ist als leichtgewichtige statische Website mit HTML, CSS und Vanilla JavaScript umgesetzt und wird über einen eigenen Linux-VPS (Caddy HTTPS) unter [sandro-abashishvili.de](https://sandro-abashishvili.de/) ausgeliefert.
 
 ## Kontakt
 
