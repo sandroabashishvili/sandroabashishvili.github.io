@@ -16,7 +16,7 @@ Ich entwickle praxisorientierte Softwarelösungen, die Abläufe, Daten und Entsc
 
 Plattform zur transparenten Beobachtung regelbasierter Bitcoin-Strategien mit Signalen, Entry-/TP-/SL-Plänen, simulierten Positionen und nachvollziehbarer Entscheidungslogik.
 
-[Live](https://sandro-abashishvili.de/Bitcoin-Live-Signals/) · [Repository](https://github.com/sandroabashishvili/Bitcoin-Live-Signals) · [YouTube](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
+[Live](https://livetradingsignals.de/) · [Repository](https://github.com/sandroabashishvili/Bitcoin-Live-Signals) · [YouTube](https://www.youtube.com/@BitcoinLiveSignalsOfficial)
 
 ### Universal Video Studio
 
@@ -28,7 +28,7 @@ Vollautomatisierte, 100 % lokale KI-Videopipeline für tägliche Kurzvideos mit 
 
 Automatisiertes Regionalportal für Nachrichten (12 offizielle Quellen, 8 Themen, 4 Städte, 10-Tage-Archiv) und Stellenangebote im öffentlichen Dienst (7 Arbeitgeberportale) mit Diagnostics-Gate, Playwright-Layout-Audit und GitHub Actions CI.
 
-[Live](https://sandro-abashishvili.de/hessen-aktuell/) · [Repository](https://github.com/sandroabashishvili/hessen-aktuell) · [YouTube](https://www.youtube.com/@HessenAktuellDE) · [Instagram](https://www.instagram.com/hessenaktuellde/)
+[Live](https://hessen-meldungen.de/) · [Repository](https://github.com/sandroabashishvili/hessen-aktuell) · [YouTube](https://www.youtube.com/@HessenAktuellDE) · [Instagram](https://www.instagram.com/hessenaktuellde/)
 
 ### Logistics Operations Dashboard
 
